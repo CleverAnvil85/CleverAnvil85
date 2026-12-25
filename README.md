@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sup, I'm CleverAnvil85 ⌨️
 
-<!--
-**CleverAnvil85/CleverAnvil85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer. Keep it simple.
 
-Here are some ideas to get you started:
+I'm a frontend engineer. Code and coffee. Writing from Florence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 🌱 Learning Danish and Lithuanian
+- 🔭 Currently building a notes app
+- 💬 Ask me about APIs
+
+## Things I build with
+
+- `Python & SQL`
+- `JavaScript & React`
+- `C++`
+- `JavaScript & Node.js`
+- `Kotlin & Android`
+- `Go & Docker`
+
+## Curious about
+
+- developer tooling
+- type systems
+
+## Currently
+
+- 🧪 Exploring automation
+- 🔨 Building a weekend experiment
